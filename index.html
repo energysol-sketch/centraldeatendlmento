@@ -1,0 +1,191 @@
+<!--
+  Arquivo: servicos_energia_solar.html
+  Descrição: Página HTML simples e responsiva listando os principais serviços de energia solar.
+  Uso: salvar como .html e abrir em qualquer navegador.
+-->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principais Serviços de Energia Solar</title>
+  <meta name="description" content="Lista dos principais serviços oferecidos no mercado de energia solar: consultoria, projeto, instalação, manutenção, monitoramento, baterias e financiamento.">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#f6a500; --muted:#9aa4b2; --glass: rgba(255,255,255,0.04);
+      --max-w:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:linear-gradient(180deg,#071026 0%, #0b1630 100%); color:#e6eef8; -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--max-w); margin:40px auto; padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ffcf6b);display:flex;align-items:center;justify-content:center;color:#072033;font-weight:700;font-size:20px}
+    h1{font-size:28px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    @media (max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.grid{grid-template-columns:1fr}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);line-height:1.45;font-size:14px}
+    .icon{width:46px;height:46px;border-radius:10px;background:var(--glass);display:inline-flex;align-items:center;justify-content:center;margin-right:12px}
+    .list{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+    .list li{display:flex;align-items:flex-start;gap:10px}
+    .bullet{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
+
+    .cta{display:flex;gap:12px;align-items:center;margin-top:28px}
+    .btn{background:var(--accent);color:#072033;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(255,255,255,0.04)}
+
+    footer{margin-top:40px;color:var(--muted);font-size:13px}
+
+    /* FAQ */
+    .faq{margin-top:28px}
+    details{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02);margin-bottom:8px}
+    details summary{cursor:pointer;outline:none;font-weight:600}
+    details p{margin:8px 0 0;color:var(--muted);font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SOL</div>
+        <div>
+          <h1>Serviços Principais — Energia Solar</h1>
+          <p class="lead">Resumo dos serviços mais requisitados no mercado de energia solar, sem vínculo a nenhuma empresa.</p>
+        </div>
+      </div>
+      <nav aria-label="Ações">
+        <a class="btn" href="#servicos">Ver serviços</a>
+        <a class="btn ghost" href="#faq">Dúvidas</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="servicos" class="grid" aria-labelledby="servicos-titulo">
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">🔍</div>
+            <div>
+              <h3>Consultoria e Análise de Viabilidade</h3>
+              <p>Estudo inicial do consumo, análise de conta de energia, viabilidade econômica, e simulações de retorno (TIR/Payback).</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Levantamento de consumo (kWh)</span></li>
+            <li><span class="bullet"></span><span>Sizing preliminar do sistema</span></li>
+            <li><span class="bullet"></span><span>Simulação financeira</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">🧭</div>
+            <div>
+              <h3>Projeto Executivo e Engenharia</h3>
+              <p>Desenvolvimento de projeto elétrico, estrutural, layout de módulos, diagrama unifilar e especificações técnicas.</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Projeto elétrico e unifilar</span></li>
+            <li><span class="bullet"></span><span>Projeto estrutural e ancoragem</span></li>
+            <li><span class="bullet"></span><span>Memorial técnico</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">🔧</div>
+            <div>
+              <h3>Instalação e Comissionamento</h3>
+              <p>Fornecimento e instalação de módulos, inversores, cabeamento, quadros de proteção e testes para entrega final.</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Montagem de estruturas</span></li>
+            <li><span class="bullet"></span><span>Instalação elétrica e conexão</span></li>
+            <li><span class="bullet"></span><span>Testes de performance e comissionamento</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">⚙️</div>
+            <div>
+              <h3>Operação & Manutenção (O&M)</h3>
+              <p>Planos de manutenção preventiva e corretiva, inspeções periódicas e relatórios de performance.</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Limpeza e inspeção de módulos</span></li>
+            <li><span class="bullet"></span><span>Monitoramento e diagnósticos remotos</span></li>
+            <li><span class="bullet"></span><span>Substituição de peças (inversores, strings)</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">🔋</div>
+            <div>
+              <h3>Sistemas de Armazenamento (Baterias)</h3>
+              <p>Dimensionamento e integração de baterias para off‑grid, on‑grid com backup e otimização de autoconsumo.</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Estudo de capacidade e autonomia</span></li>
+            <li><span class="bullet"></span><span>Integração com inversores híbridos</span></li>
+            <li><span class="bullet"></span><span>Gestão térmica e segurança</span></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div style="display:flex;align-items:center">
+            <div class="icon">💰</div>
+            <div>
+              <h3>Financiamento, Incentivos e Projetos Comerciais</h3>
+              <p>Suporte em linhas de financiamento, leitos de incentivo e estruturação de projetos para empresas e condomínios.</p>
+            </div>
+          </div>
+          <ul class="list">
+            <li><span class="bullet"></span><span>Apoio em financiamento e leasing</span></li>
+            <li><span class="bullet"></span><span>Simulação de PPA (Power Purchase Agreement)</span></li>
+            <li><span class="bullet"></span><span>Incentivos fiscais e programas locais</span></li>
+          </ul>
+        </article>
+
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-titulo">
+        <h2 id="faq-titulo" style="margin-top:8px">Perguntas Frequentes</h2>
+        <details>
+          <summary>Quanto tempo leva a instalação de um sistema residencial?</summary>
+          <p>Normalmente entre 1 a 5 dias úteis, dependendo do porte do sistema e da necessidade de adaptações estruturais.</p>
+        </details>
+        <details>
+          <summary>O que é necessário para começar uma cotação?</summary>
+          <p>Dados da conta de energia (últimos 12 meses), endereço e foto do local (telhado ou área livre) são suficientes para uma cotação inicial.</p>
+        </details>
+        <details>
+          <summary>As baterias precisam de manutenção?</summary>
+          <p>Sim — dependendo da tecnologia (lítio, chumbo ácido), recomenda‑se inspeção periódica e verificação de sistema de gestão (BMS).</p>
+        </details>
+      </section>
+
+      <div class="cta">
+        <a class="btn" href="#servicos">Ver serviços</a>
+        <a class="btn ghost" href="#faq">Ver perguntas</a>
+      </div>
+
+    </main>
+
+    <footer>
+      <p>Modelo informativo — sem vínculo com empresas. Use como template para landing page ou material educativo.</p>
+    </footer>
+  </div>
+</body>
+</html>
